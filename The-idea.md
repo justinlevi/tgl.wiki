@@ -3,6 +3,7 @@ Welcome to the tgl wiki!
 # COACTIVE WHEEL OF LIFE
 
 Rate your agreement with the following statements using the sliding scale.
+
 DON’T Agree --------> HIGHLY Agree
 
 **Career**
